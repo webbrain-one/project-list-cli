@@ -1,3 +1,5 @@
+
+
 # project-list-cli
 
  A way to easily navigate to projects in the terminal.
@@ -36,4 +38,5 @@ A configuration file will be created automatically in your home directory `~/.pr
 ls   | show a list of projects
 add  | add a project to the list, while in the project folder
 rm   | remove project from list, while in the project folder
+up / update | update the list of paths, delete broken paths
 help | show help
